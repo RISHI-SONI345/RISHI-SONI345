@@ -1,8 +1,8 @@
 <h1 align="center">Rishi Soni</h1>
 
 <p align="center">
-  <b>Software Engineer · Backend & Distributed Systems</b><br/>
-  Indore, India · <a href="mailto:rishisoni.tech@gmail.com">rishisoni.tech@gmail.com</a>
+  <b>Java Backend Engineer · Spring Boot, PostgreSQL, Redis</b><br/>
+  Ashok Nagar, India (open to relocation) · <a href="mailto:hi.rishisoni@gmail.com">hi.rishisoni@gmail.com</a>
 </p>
 
 <p align="center">
@@ -12,8 +12,14 @@
 </p>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=RISHI-SONI345&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+</p>
+
+<p align="center">
   <code>Java 21</code> • <code>Spring Boot 4</code> • <code>Spring Modulith</code> • <code>PostgreSQL 17</code> • <code>Redis</code> • <code>Resilience4j</code> • <code>ArchUnit</code> • <code>React Native</code>
 </p>
+
+2026 B.Tech CSE graduate seeking junior Java backend / software engineer roles. I build production Spring Boot systems — most recently [StageMinute](https://stageminute.app), a live AI speech-coaching platform. Immediate joiner, open to relocation.
 
 ---
 
@@ -52,11 +58,9 @@
 │             │                                                                                   │
 │             ├──(Java 21 Virtual Threads)──▶ Deepgram Nova-3 (Streaming Transcription)          │
 │             ├──(Resilience4j Bulkhead)────▶ Gemini Flash (Structured Acoustic Feedback)         │
-│             │                                                                                   │
 │             ▼                                                                                   │
 │  [ Deterministic Scoring Core ] (Pure Domain Logic · 99% Branch Coverage · 42 Audio Fixtures)   │
 │             │                                                                                   │
-│             ▼                                                                                   │
 │  [ Transactional Outbox Module ] ─────────▶ [ Durable Webhook Inbox & Entitlements Engine ]     │
 │                                                                                                 │
 │  * Architecture rules & non-cyclic module boundaries validated continuously via ArchUnit *      │
@@ -86,8 +90,8 @@
 
 ### 💼 Production Experience
 
-#### **Software Engineer** — Lost Ferry Interactive
-*Aug 2025 – Aug 2026 · Remote*
+#### **Software Engineer Intern / Software Engineer** — Lost Ferry Interactive
+*Nov 2024 – Mar 2025 · Remote*
 
 * **DocIt — Secure Document Vault** *(10K+ Monthly Active Users)*
   - **Performance Optimization:** Cut client-side API response latency by **40%** (2.5s → 1.5s) via query caching, pagination, and payload optimization.
@@ -137,7 +141,7 @@
 ### 📬 Get In Touch
 
 <p align="center">
-  <a href="mailto:rishisoni.tech@gmail.com"><b>rishisoni.tech@gmail.com</b></a> •
+  <a href="mailto:hi.rishisoni@gmail.com"><b>hi.rishisoni@gmail.com</b></a> •
   <a href="https://linkedin.com/in/rishi-soni-7427b4252"><b>LinkedIn</b></a> •
   <a href="https://leetcode.com/u/rishisoni1545"><b>LeetCode</b></a> •
   <a href="https://github.com/RISHI-SONI345"><b>GitHub</b></a>
